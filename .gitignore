@@ -76,3 +76,4 @@ yarn-error.log
 # React Native native folders
 android/
 ios/
+src/example/
